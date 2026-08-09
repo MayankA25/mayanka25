@@ -19,7 +19,7 @@ A production-ready, TypeScript-first rate limiting package for Node.js.
 * TypeScript-first design
 * Configurable key generation
 
-**[📦 npm](YOUR_NPM_URL) · [💻 GitHub](YOUR_RATE_FORGE_GITHUB_URL) · [📚 Documentation](YOUR_RATE_FORGE_DOCS_URL)**
+**[📦 npm](https://www.npmjs.com/package/rate-forge) · [💻 GitHub](https://github.com/MayankA25) · [📚 Documentation](YOUR_RATE_FORGE_DOCS_URL)**
 
 ---
 
@@ -65,7 +65,7 @@ Production-oriented rate limiter for Node.js with multiple algorithms and plugga
 
 **TypeScript · Node.js · Redis**
 
-[View Repository →](YOUR_RATE_FORGE_GITHUB_URL)
+[View Repository →](https://github.com/MayankA25/rate-forge)
 
 ---
 
@@ -75,7 +75,7 @@ A real-time carpooling platform with ride matching, live location tracking, inte
 
 **MongoDB · Express · React · Node.js · Socket.IO · OpenStreetMap · Leaflet · JWT · Cloudinary**
 
-[View Repository →](YOUR_RIDEMATE_GITHUB_URL)
+[View Repository →](https://github.com/MayankA25/RideMate)
 
 ---
 
@@ -85,7 +85,7 @@ A student and placement platform featuring real-time forums, collaborative ToDo 
 
 **MongoDB · Express · React · Node.js · Google Calendar API · Cloudinary · Multer**
 
-[View Repository →](YOUR_STUDOSPHERE_GITHUB_URL)
+[View Repository →](https://github.com/MayankA25/StudoSphere)
 
 ---
 
@@ -99,7 +99,7 @@ A scalable email system designed for placement communications with campaign sche
 * Scheduled and automated sending
 * Reduced manual effort by 70%
 
-[View Repository →](YOUR_BULK_MAILER_GITHUB_URL)
+[View Repository →](https://github.com/MayankA25/Bulk-Mailer)
 
 ---
 
@@ -107,11 +107,11 @@ A scalable email system designed for placement communications with campaign sche
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=MayankA25E&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
     height="180"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayankA25&layout=compact&theme=github_dark&hide_border=true"
     height="180"
   />
 </p>
@@ -122,7 +122,7 @@ A scalable email system designed for placement communications with campaign sche
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true"
+    src="https://streak-stats.demolab.com?user=MayankA25&theme=github-dark-blue&hide_border=true"
   />
 </p>
 
@@ -132,7 +132,7 @@ A scalable email system designed for placement communications with campaign sche
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=MayankA25&theme=github-compact&hide_border=true"
   />
 </p>
 
@@ -152,19 +152,19 @@ A scalable email system designed for placement communications with campaign sche
 
 <p align="left">
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://mayankarora-eta.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/mayank-arora-336256320">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="YOUR_NPM_URL">
+<a href="https://www.npmjs.com/~mayank_arora_25">
   <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:mayank.a125052@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -179,7 +179,6 @@ Scalable Web Applications
 REST APIs & Backend Systems
 Real-Time Applications
 Developer Tools
-Cloud-Deployed Solutions
 Distributed & Data-Driven Systems
 ```
 
@@ -193,7 +192,6 @@ System Design
 Backend Architecture
 Database Design
 Distributed Systems
-Cloud & Infrastructure
 ```
 
 ---
