@@ -142,7 +142,7 @@ A scalable email system designed for placement communications with campaign sche
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=10"
+    src="https://github-profile-trophy.vercel.app/?username=MayankA25&theme=darkhub&no-frame=true&no-bg=true&margin-w=10"
   />
 </p>
 
