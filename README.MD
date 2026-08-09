@@ -103,21 +103,6 @@ A scalable email system designed for placement communications with campaign sche
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=MayankA25E&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayankA25&layout=compact&theme=github_dark&hide_border=true"
-    height="180"
-  />
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
@@ -133,16 +118,6 @@ A scalable email system designed for placement communications with campaign sche
 <p align="center">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=MayankA25&theme=github-compact&hide_border=true"
-  />
-</p>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=MayankA25&theme=darkhub&no-frame=true&no-bg=true&margin-w=10"
   />
 </p>
 
